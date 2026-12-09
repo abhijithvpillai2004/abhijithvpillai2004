@@ -39,5 +39,10 @@ AI & ML undergraduate based in India, focused on deep learning, generative AI, m
 
 ### Connect
 
-- **LinkedIn:** [linkedin.com/in/abhijithvpillai07](https://linkedin.com/in/abhijithvpillai07)
-- **Email:** [abhijithvpillai2023@gmail.com](mailto:abhijithvpillai2023@gmail.com)
+<p>
+  <a href="https://linkedin.com/in/abhijithvpillai07"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="24" height="24" align="absmiddle" /></a>
+  &nbsp;<a href="https://linkedin.com/in/abhijithvpillai07">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:abhijithvpillai2023@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" /><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="24" height="24" align="absmiddle" /></picture></a>
+  &nbsp;<a href="mailto:abhijithvpillai2023@gmail.com">abhijithvpillai2023@gmail.com</a>
+</p>
