@@ -1,12 +1,12 @@
 # Abhijith V Pillai
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=520&height=30&lines=AI+%26+ML+Undergraduate;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=520&height=30&lines=AI+%26+ML+Undergraduate;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
-  <img alt="AI & ML Undergraduate · Deep Learning & Generative AI · Building Intelligent Systems" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=520&height=30&lines=AI+%26+ML+Undergraduate;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
+  <img alt="AI & ML Undergraduate · Multi-Agent Reinforcement Learning · Deep Learning & Generative AI · Building intelligent systems" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
 </picture>
 
-AI & ML undergraduate based in India, focused on deep learning, generative AI, multi-agent systems, and building practical intelligent software.
+AI & ML developer working across deep learning, multi-agent RL, physics simulation, and applied security—plus Unity games and full-stack web apps.
 
 ---
 
