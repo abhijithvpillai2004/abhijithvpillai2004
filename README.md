@@ -1,9 +1,9 @@
 # Abhijith V Pillai
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
-  <img alt="AI & ML Undergraduate · Multi-Agent Reinforcement Learning · Deep Learning & Generative AI · Building intelligent systems" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+intelligent+systems" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
+  <img alt="AI & ML Undergraduate · Multi-Agent Reinforcement Learning · Deep Learning & Generative AI · Building Intelligent Systems" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
 </picture>
 
 AI & ML developer working across deep learning, multi-agent RL, physics simulation, and applied security—plus Unity games and full-stack web apps.
@@ -12,9 +12,8 @@ AI & ML developer working across deep learning, multi-agent RL, physics simulati
 
 ### Currently Working On
 
-- **LLM-Mediated Multi-Agent RL** — Coupling 3D Unity PhysX escape-room simulations with personality conditioning and closed-loop Gemini reward synthesis.
-- **Adaptive Drone Swarm Control** — Studying multi-rotor downwash and uncertainty-aware online wake learning in PyBullet.
-- **Applied ML & Uncertainty Calibration** — Building sequence/transformer models for phishing URL detection and conformal prediction pipelines for illiquid bond valuation.
+- **[PhishGuard — Jira Link-Safety App](https://github.com/abhijithvpillai2004/phishguard)** — Building a Jira Service Management Forge app for the Atlassian Codegeist 2026 hackathon that flags risky ticket links using hosted ML and fallback rules.
+- **Rebuilding [phishing-url-detection](https://github.com/abhijithvpillai2004/phishing-url-detection)** — Reworking a dual-stream BiLSTM–Transformer with domain-grouped splits and time-based evaluation after eliminating data leakage.
 
 ---
 
