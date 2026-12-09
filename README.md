@@ -34,13 +34,9 @@ AI & ML developer working across deep learning, multi-agent RL, physics simulati
 
 ### Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=light" />
-  <img alt="Python, C#, JavaScript, HTML, CSS, PyTorch, TensorFlow, scikit-learn, Unity, React, Vite, Node.js, Express, SQLite, Docker, Git" src="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=dark" />
-</picture>
-
-**Also working with:** `PyBullet` · `Gymnasium` · `Unity ML-Agents` · `ONNX Runtime` · `Atlassian Forge` · `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `pytest`
+- **Languages:** `Python` · `C#` · `JavaScript`
+- **ML & Simulation:** `PyTorch` · `TensorFlow` · `scikit-learn` · `PyBullet` · `Unity ML-Agents`
+- **App & Tooling:** `Unity 6` · `React` · `Node.js` · `Docker` · `Git`
 
 ---
 
