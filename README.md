@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-top-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-top-light.svg" />
+  <img alt="" src="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-top-dark.svg" width="100%" height="44" />
+</picture>
+
 # Abhijith V Pillai
 
 <picture>
@@ -28,11 +34,23 @@ AI & ML developer working across deep learning, multi-agent RL, physics simulati
 
 ### Tech Stack
 
-- **Languages:** `Python` · `C#` · `JavaScript` · `HTML/CSS`
-- **ML & Simulation:** `PyTorch` · `TensorFlow` · `scikit-learn` · `ONNX Runtime` · `PyBullet` · `Gymnasium` · `Unity ML-Agents`
-- **Data & Scientific:** `NumPy` · `pandas` · `SciPy` · `Matplotlib`
-- **Game & Web:** `Unity 6` · `React` · `Vite` · `Node.js` · `Express.js` · `SQLite`
-- **Tools:** `Git` · `Docker` · `pytest`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=light" />
+  <img alt="Python, C#, JavaScript, HTML, CSS, PyTorch, TensorFlow, scikit-learn, Unity, React, Vite, Node.js, Express, SQLite, Docker, Git" src="https://skillicons.dev/icons?i=python,cs,js,html,css,pytorch,tensorflow,sklearn,unity,react,vite,nodejs,express,sqlite,docker,git&perline=8&theme=dark" />
+</picture>
+
+**Also working with:** `PyBullet` · `Gymnasium` · `Unity ML-Agents` · `ONNX Runtime` · `Atlassian Forge` · `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `pytest`
+
+---
+
+### Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 ---
 
@@ -45,3 +63,9 @@ AI & ML developer working across deep learning, multi-agent RL, physics simulati
   <a href="mailto:abhijithvpillai2023@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" /><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="24" height="24" align="absmiddle" /></picture></a>
   &nbsp;<a href="mailto:abhijithvpillai2023@gmail.com">abhijithvpillai2023@gmail.com</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-bottom-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-bottom-light.svg" />
+  <img alt="" src="https://raw.githubusercontent.com/abhijithvpillai2004/abhijithvpillai2004/main/assets/wave-bottom-dark.svg" width="100%" height="44" />
+</picture>
