@@ -7,9 +7,9 @@
 # Abhijith V Pillai
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
-  <img alt="AI & ML Undergraduate · Multi-Agent Reinforcement Learning · Deep Learning & Generative AI · Building Intelligent Systems" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=AI+%26+ML+Undergraduate;Multi-Agent+Reinforcement+Learning;Deep+Learning+%26+Generative+AI;Building+Intelligent+Systems" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=560&height=30&lines=Machine+Learning;Generative+AI;Simulation+%26+Control;Applied+Security" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=Machine+Learning;Generative+AI;Simulation+%26+Control;Applied+Security" />
+  <img alt="Machine Learning · Generative AI · Simulation & Control · Applied Security" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=Machine+Learning;Generative+AI;Simulation+%26+Control;Applied+Security" />
 </picture>
 
 AI & ML developer working across deep learning, multi-agent RL, physics simulation, and applied security—plus Unity games and full-stack web apps.
