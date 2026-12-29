@@ -53,11 +53,17 @@ AI & ML developer working across deep learning, multi-agent RL, physics simulati
 ### Connect
 
 <p>
-  <a href="https://linkedin.com/in/abhijithvpillai07"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="24" height="24" align="absmiddle" /></a>
-  &nbsp;<a href="https://linkedin.com/in/abhijithvpillai07">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:abhijithvpillai2023@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" /><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="24" height="24" align="absmiddle" /></picture></a>
-  &nbsp;<a href="mailto:abhijithvpillai2023@gmail.com">abhijithvpillai2023@gmail.com</a>
+  <a href="https://linkedin.com/in/abhijithvpillai07" title="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="36" height="36" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:abhijithvpillai2023@gmail.com" title="abhijithvpillai2023@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" />
+      <img src="https://skillicons.dev/icons?i=gmail" alt="Email: abhijithvpillai2023@gmail.com" width="36" height="36" />
+    </picture>
+  </a>
 </p>
 
 <picture>
