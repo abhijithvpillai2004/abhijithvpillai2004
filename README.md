@@ -12,31 +12,31 @@
   <img alt="Machine Learning · Generative AI · Simulation & Control · Applied Security" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=0969DA&vCenter=true&width=560&height=30&lines=Machine+Learning;Generative+AI;Simulation+%26+Control;Applied+Security" />
 </picture>
 
-AI & ML developer working across deep learning, multi-agent RL, physics simulation, and applied security—plus Unity games and full-stack web apps.
+AI & ML developer working across deep learning, multi-agent RL, RAG & LLM systems, physics simulation, and applied security—plus Unity games and full-stack web apps.
 
 ---
 
 ### Currently Working On
 
-- **[PhishGuard — Jira Link-Safety App](https://github.com/abhijithvpillai2004/phishguard)** — Building a Jira Service Management Forge app for the Atlassian Codegeist 2026 hackathon that flags risky ticket links using hosted ML and fallback rules.
-- **Rebuilding [phishing-url-detection](https://github.com/abhijithvpillai2004/phishing-url-detection)** — Reworking a dual-stream BiLSTM–Transformer with domain-grouped splits and time-based evaluation after eliminating data leakage.
+- **[bug-triage-rag](https://github.com/abhijithvpillai2004/bug-triage-rag)** — Building a codebase-aware bug triage RAG engine with AST chunking, local FAISS + BM25 + cross-encoder retrieval, and deterministic citation verification across 120 real GitHub issues.
+- **[phishguard-agentweb](https://github.com/abhijithvpillai2004/phishguard-agentweb)** — Building a browser-native BiLSTM–Transformer phishing scanner and agent-manifest / prompt-injection trust auditor for the Open Agentic Web Challenge.
 
 ---
 
 ### Featured Projects
 
 - **[LLM-PersonalityAgents-MARL](https://github.com/abhijithvpillai2004/LLM-PersonalityAgents-MARL)** — End-to-end 3D cooperative multi-agent reinforcement learning testbed in Unity ML-Agents with OCEAN trait conditioning and Gemini reward synthesis (`C#`, `Unity`, `PyTorch`)
+- **[phishguard](https://github.com/abhijithvpillai2004/phishguard)** — Atlassian Codegeist 2026 Forge app for Jira Service Management running an in-app BiLSTM–Transformer phishing detector with a Rovo agent, MCP tools, and Teamwork Graph connector (`JavaScript`, `Atlassian Forge`, `React`)
 - **[uncertainty-aware-drone-swarm-control](https://github.com/abhijithvpillai2004/uncertainty-aware-drone-swarm-control)** — PyBullet simulation study of rotor downwash in multi-drone formations with an online uncertainty-aware adaptive controller (`Python`, `PyBullet`, `Gymnasium`)
 - **[phishing-url-detection](https://github.com/abhijithvpillai2004/phishing-url-detection)** — Hybrid BiLSTM–Transformer for multi-granular phishing URL detection achieving 95.5% accuracy and 0.992 AUC on unseen external test sites (`Python`, `TensorFlow`)
-- **[echoes-unity](https://github.com/abhijithvpillai2004/echoes-unity)** — 2D turn-based grid tactics puzzle game in Unity 6 where previous runs replay as deterministic ghost echoes (`C#`, `Unity 6`)
 
 ---
 
 ### Tech Stack
 
 - **Languages:** `Python` · `C#` · `JavaScript`
-- **ML & Simulation:** `PyTorch` · `TensorFlow` · `scikit-learn` · `PyBullet` · `Unity ML-Agents`
-- **App & Tooling:** `Unity 6` · `React` · `Node.js` · `Docker` · `Git`
+- **ML & AI:** `PyTorch` · `TensorFlow` · `scikit-learn` · `FAISS` · `PyBullet` · `Unity ML-Agents`
+- **Apps & Tooling:** `FastAPI` · `Atlassian Forge` · `React` · `Unity 6` · `Docker` · `Git`
 
 ---
 
